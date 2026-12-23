@@ -1,4 +1,6 @@
-agent-base @ git+https://github.com/monte-carlo-data/agent-base.git@v0.0.7
+# Since v0.0.8 agent-base only sets a boto3 minimum; the tested boto3 is the one locked in
+# requirements.txt. Recompile with `--upgrade-package <name>`, never a blanket `--upgrade`.
+agent-base @ git+https://github.com/monte-carlo-data/agent-base.git@v0.0.8
 
 requests>=2.32.4 # Upgraded in VULN-616
 retry2==0.9.5
